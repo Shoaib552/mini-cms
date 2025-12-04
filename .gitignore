@@ -1,0 +1,31 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Output binaries
+/bin/
+/build/
+/dist/
+/out/
+
+# Go modules
+/go.sum
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node/Tailwind assets (if used)
+node_modules/
+assets/node_modules/
+assets/build/
